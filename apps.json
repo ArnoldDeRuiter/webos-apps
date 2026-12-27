@@ -1,0 +1,10 @@
+[
+    {"repo": "nightingale-webos"},
+    {"repo": "f1tv-webos"},
+    {"repo": "f1tv-gpradio-webos", "title": "F1TV + Grand Prix Radio"},
+    {"repo": "family7-webos"},
+    {"repo": "grandprixradio-webos"},
+    {"repo": "cwa-client-webos"},
+    {"repo": "magic-mapper-webos"},
+    {"repo": "npo-webos", "private": true, "description": "Unofficial NPO Start app. Its repository is private for now, so installing it from here fails."}
+]

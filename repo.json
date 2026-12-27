@@ -1,0 +1,162 @@
+{
+    "paging": {
+        "page": 1,
+        "count": 8,
+        "maxPage": 1,
+        "itemsTotal": 8
+    },
+    "packages": [
+        {
+            "id": "nl.arnolderuiter.nightingale",
+            "title": "Nightingale",
+            "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/nightingale-webos/master/icon.png",
+            "manifest": {
+                "id": "nl.arnolderuiter.nightingale",
+                "version": "0.1.1",
+                "type": "web",
+                "title": "Nightingale",
+                "appDescription": "Unofficial launcher for a self-hosted Nightingale karaoke server. Asks for the server address once.",
+                "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/nightingale-webos/master/icon.png",
+                "sourceUrl": "https://github.com/ArnoldDeRuiter/nightingale-webos",
+                "rootRequired": false,
+                "ipkUrl": "https://github.com/ArnoldDeRuiter/nightingale-webos/releases/download/0.1.1/nl.arnolderuiter.nightingale_0.1.1_all.ipk",
+                "ipkHash": {
+                    "sha256": "6d370db23a6c5e964780816d0bbc640bcd772e3832294c615b3e84f8c64f55bd"
+                }
+            }
+        },
+        {
+            "id": "nl.arnolderuiter.f1tv",
+            "title": "F1 TV",
+            "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/f1tv-webos/master/icon.png",
+            "manifest": {
+                "id": "nl.arnolderuiter.f1tv",
+                "version": "0.2.5",
+                "type": "web",
+                "title": "F1 TV",
+                "appDescription": "Unofficial F1TV wrapper -- full-screen launcher for F1TV's own website, no Chromecast needed, with optional login-field autofill.",
+                "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/f1tv-webos/master/icon.png",
+                "sourceUrl": "https://github.com/ArnoldDeRuiter/f1tv-webos",
+                "rootRequired": false,
+                "ipkUrl": "https://github.com/ArnoldDeRuiter/f1tv-webos/releases/download/0.2.5/nl.arnolderuiter.f1tv_0.2.5_all.ipk",
+                "ipkHash": {
+                    "sha256": "62f9c2e77c61566914664522221bee39e2cb32fa28a7f1de6076e5696179326f"
+                }
+            }
+        },
+        {
+            "id": "nl.arnolderuiter.f1tvgpradio",
+            "title": "F1TV + Grand Prix Radio",
+            "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/f1tv-gpradio-webos/master/icon.png",
+            "manifest": {
+                "id": "nl.arnolderuiter.f1tvgpradio",
+                "version": "1.0.6",
+                "type": "web",
+                "title": "F1TV + Grand Prix Radio",
+                "appDescription": "Unofficial F1TV + Grand Prix Radio combo -- full-screen F1TV video with a toggle-able Grand Prix Radio audio overlay widget, so both can run at once.",
+                "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/f1tv-gpradio-webos/master/icon.png",
+                "sourceUrl": "https://github.com/ArnoldDeRuiter/f1tv-gpradio-webos",
+                "rootRequired": false,
+                "ipkUrl": "https://github.com/ArnoldDeRuiter/f1tv-gpradio-webos/releases/download/1.0.6/nl.arnolderuiter.f1tvgpradio_1.0.6_all.ipk",
+                "ipkHash": {
+                    "sha256": "131cf675e0971680bb53d0947fcac3d19268c1a3f00cb52487308ca38df385fa"
+                }
+            }
+        },
+        {
+            "id": "nl.arnolderuiter.family7",
+            "title": "Family7",
+            "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/family7-webos/master/icon.png",
+            "manifest": {
+                "id": "nl.arnolderuiter.family7",
+                "version": "0.2.3",
+                "type": "web",
+                "title": "Family7",
+                "appDescription": "Unofficial Family7+ wrapper -- full-screen launcher for Family7's own website, with a scroll fix and optional login-field autofill.",
+                "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/family7-webos/master/icon.png",
+                "sourceUrl": "https://github.com/ArnoldDeRuiter/family7-webos",
+                "rootRequired": false,
+                "ipkUrl": "https://github.com/ArnoldDeRuiter/family7-webos/releases/download/0.2.3/nl.arnolderuiter.family7_0.2.3_all.ipk",
+                "ipkHash": {
+                    "sha256": "302635363d0758ef31d1d67cc96896102df3110f643a5d915473cbf23cddf48e"
+                }
+            }
+        },
+        {
+            "id": "nl.arnolderuiter.grandprixradio",
+            "title": "Grand Prix Radio",
+            "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/grandprixradio-webos/HEAD/icon.png",
+            "manifest": {
+                "id": "nl.arnolderuiter.grandprixradio",
+                "version": "0.1.5",
+                "type": "web",
+                "title": "Grand Prix Radio",
+                "appDescription": "Grand Prix Radio",
+                "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/grandprixradio-webos/HEAD/icon.png",
+                "sourceUrl": "https://github.com/ArnoldDeRuiter/grandprixradio-webos",
+                "rootRequired": false,
+                "ipkUrl": "https://github.com/ArnoldDeRuiter/grandprixradio-webos/releases/download/0.1.5/nl.arnolderuiter.grandprixradio_0.1.5_all.ipk",
+                "ipkHash": {
+                    "sha256": "d62435de849fa3379f6f2265db40bb77c9767352b8ce3394410601aa0aa29df6"
+                }
+            }
+        },
+        {
+            "id": "nl.arnolderuiter.cwa",
+            "title": "CWA Reader",
+            "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/cwa-client-webos/master/icon.png",
+            "manifest": {
+                "id": "nl.arnolderuiter.cwa",
+                "version": "1.0.0",
+                "type": "web",
+                "title": "CWA Reader",
+                "appDescription": "Calibre-Web Automated (cwa.1701.nl) wrapper -- full-screen launcher with D-pad left/right mapped to page-turn clicks.",
+                "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/cwa-client-webos/master/icon.png",
+                "sourceUrl": "https://github.com/ArnoldDeRuiter/cwa-client-webos",
+                "rootRequired": false,
+                "ipkUrl": "https://github.com/ArnoldDeRuiter/cwa-client-webos/releases/download/1.0.0/nl.arnolderuiter.cwa_1.0.0_all.ipk",
+                "ipkHash": {
+                    "sha256": "304ff985922db806880564001ab9657e5b47b2da59446259bcacd93fdbbc3522"
+                }
+            }
+        },
+        {
+            "id": "com.github.afonsojramos.magicmapper",
+            "title": "Magic Mapper",
+            "iconUri": "https://github.com/ArnoldDeRuiter/magic-mapper-webos/releases/latest/download/largeIcon.png",
+            "manifest": {
+                "id": "com.github.afonsojramos.magicmapper",
+                "version": "1.0.9",
+                "type": "web",
+                "title": "Magic Mapper",
+                "appDescription": "Discover, disable, and remap LG Magic Remote buttons from the TV",
+                "iconUri": "https://github.com/ArnoldDeRuiter/magic-mapper-webos/releases/latest/download/largeIcon.png",
+                "sourceUrl": "https://github.com/ArnoldDeRuiter/magic-mapper-webos",
+                "rootRequired": true,
+                "ipkUrl": "https://github.com/ArnoldDeRuiter/magic-mapper-webos/releases/download/1.0.9/com.github.afonsojramos.magicmapper_1.0.9_all.ipk",
+                "ipkHash": {
+                    "sha256": "3938f4dbd6cea45367224323e734b28df2bd93e40a029c669ee04f423f62f454"
+                }
+            }
+        },
+        {
+            "id": "nl.arnolderuiter.npo",
+            "title": "NPO Start",
+            "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/npo-webos/master/icon.png",
+            "manifest": {
+                "id": "nl.arnolderuiter.npo",
+                "version": "0.1.7",
+                "type": "web",
+                "title": "NPO Start",
+                "appDescription": "Unofficial NPO Start app. Its repository is private for now, so installing it from here fails.",
+                "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/npo-webos/master/icon.png",
+                "sourceUrl": "https://github.com/ArnoldDeRuiter/npo-webos",
+                "rootRequired": true,
+                "ipkUrl": "https://github.com/ArnoldDeRuiter/npo-webos/releases/download/0.1.7/nl.arnolderuiter.npo_0.1.7_all.ipk",
+                "ipkHash": {
+                    "sha256": "0afdd13a148b6ce1f8c7b04629502269f15b9ea5d27e03fd85c14a94b938bd3e"
+                }
+            }
+        }
+    ]
+}
