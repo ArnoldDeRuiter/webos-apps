@@ -12,16 +12,16 @@
             "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/nightingale-webos/master/icon.png",
             "manifest": {
                 "id": "nl.arnolderuiter.nightingale",
-                "version": "0.9.1",
+                "version": "0.10.0",
                 "type": "web",
                 "title": "Nightingale",
                 "appDescription": "Unofficial karaoke app for a self-hosted Nightingale server: large covers and lyrics, a queue and the phone remote.",
                 "iconUri": "https://raw.githubusercontent.com/ArnoldDeRuiter/nightingale-webos/master/icon.png",
                 "sourceUrl": "https://github.com/ArnoldDeRuiter/nightingale-webos",
                 "rootRequired": false,
-                "ipkUrl": "https://github.com/ArnoldDeRuiter/nightingale-webos/releases/download/0.9.1/nl.arnolderuiter.nightingale_0.9.1_all.ipk",
+                "ipkUrl": "https://github.com/ArnoldDeRuiter/nightingale-webos/releases/download/0.10.0/nl.arnolderuiter.nightingale_0.10.0_all.ipk",
                 "ipkHash": {
-                    "sha256": "38458d10543d1ebd0aec3fc745c3f917ed7f4004f5aa835c0997dbaf4fa6cd4d"
+                    "sha256": "067be3e5ff24cdd31558844e584fd72bbe6a37e6b7b1d0b430114c9578a5fafc"
                 }
             }
         },
